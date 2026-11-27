@@ -73,7 +73,7 @@ Use your NHM username and password, which are the same credentials you use to lo
 
 To log in using PuTTY, enter the hostname `hpc-jobs-001` and select **Open**. 
 
-![PuTTY](hpc_images/PuTTY.png)
+![PuTTY](hpc_images/putty.png)
 
 Enter your username and password at the prompt to log in, and you will be presented with the welcome message:
 ```
