@@ -15,7 +15,7 @@ As these servers are shared between users and have no job scheduler to manage re
 
 All information relating to Franklin and Sanger - including how to request access, log in, and use the available software - is maintained in a dedicated user guide:
 
-[**Franklin and Sanger user guide**](https://pgfoster.gitlab.io/g23/franklin/)
+[**Franklin and Sanger user guide**](https://franklindocs-naturalhistorymuseum.msappproxy.net/)
 
 Please refer to that guide for full, up-to-date instructions.
 
