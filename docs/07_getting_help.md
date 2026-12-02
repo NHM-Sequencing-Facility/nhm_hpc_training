@@ -17,7 +17,7 @@ If you get stuck, the best place to go for help depends on which resource you ar
 ## Franklin and Sanger
 
 - Managed by Peter Foster ([p.foster2@gmail.com](mailto:p.foster2@gmail.com) / [p.foster@nhm.ac.uk](mailto:p.foster@nhm.ac.uk)), who is available for advice on how to use these servers.
-- [Franklin and Sanger user guide](https://pgfoster.gitlab.io/g23/franklin/)
+- [Franklin and Sanger user guide](https://franklindocs-naturalhistorymuseum.msappproxy.net/)
 
 ## Crop Diversity
 
